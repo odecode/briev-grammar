@@ -1,3 +1,4 @@
+
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -162,15 +163,7 @@
       other commercial damages or losses), even if such Contributor
       has been advised of the possibility of such damages.
 
-   9. Runtime Exception for Use as a Language. When the Work or any
-       Derivative Work thereof is used to generate code ("generated code"),
-       such generated code shall not be subject to the terms of this License,
-       provided that the generated code itself is not a Derivative Work of
-       the Work. This exception does not apply to code that is itself a
-       compiler, interpreter, or similar tool that incorporates or embeds
-       the Work.
-
-   10. Accepting Warranty or Additional Liability. While redistributing
+   9. Accepting Warranty or Additional Liability. While redistributing
       the Work or Derivative Works thereof, You may choose to offer,
       and charge a fee for, acceptance of support, warranty, indemnity,
       or other liability obligations and/or rights consistent with this
@@ -194,7 +187,7 @@
       same "printed page" as the copyright notice for easier
       identification within third-party archives.
 
-   Copyright 2026 Randy Smits-Schreuder Goedheijt
+   Copyright [yyyy] [name of copyright owner]
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
@@ -207,20 +200,3 @@
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
-
----- LLVM Exceptions to the Apache 2.0 License ----
-
-As an exception, if, as a result of your compiling your source code, portions
-of this Software are embedded into an Object form of such source code, you
-may redistribute such embedded portions in such Object form without complying
-with the conditions of Sections 4(a), 4(b) and 4(d) of the License.
-
-In addition, if you combine or link compiled forms of this Software with
-software that is licensed under the GPLv2 ("Combined Software") and if a court
-of competent jurisdiction determines that the patent provision (Section 3),
-the indemnity provision (Section 9) or other Section of the License conflicts
-with the conditions of the GPLv2, you may redistribute such Combined Software
-without complying with those conditions of the License.
-
-You may also redistribute this Software with the GNU General Public License as
-provided for in sections 4(b), 4(c), and 4(e) of the License.

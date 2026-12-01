@@ -39,4 +39,4 @@ node report [balance == 50][true] {
 
 ## License
 
-Apache-2.0 WITH LLVM-exception — see `LICENSE` and `NOTICE`.
+Apache-2.0 — see `LICENSE`.
